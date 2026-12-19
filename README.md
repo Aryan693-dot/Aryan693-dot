@@ -144,8 +144,7 @@ Compares a resume against a target job description to produce an **ATS match sco
 
 - **Hackathon Team Lead & Finalist:** Smart India Hackathon 2025, Hack4Bengal 2026, Smart Bengal Hackathon 2024. **3rd rank out of 150+ teams** at Internal SIH 2025.
 - **LeetCode:** completed the *100 Days of Code* challenge with **350+ problems solved** and a 45-day streak.
-- **Student & Placement Coordinator (Dept. of CS):** manage corporate outreach and coordinate placement drives.
-- **Class Representative (2023 – Present):** elected to represent the cohort and organize departmental tech events.
+
 
 ---
 
